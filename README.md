@@ -15,7 +15,3 @@ Python · LangChain · Gradio · Groq API · OpenCage API
 ## My Role
 I designed and built the full prototype — from UX conversation flow to AI integration.
 
-## Demo
-Run locally:
-```bash
-python app.py
